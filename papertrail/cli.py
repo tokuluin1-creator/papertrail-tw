@@ -14,6 +14,20 @@ from .journals import catalogue, lookup
 from .materials import load_project
 
 
+RESEARCH_TOOLS = (
+    ("find", "Connected Papers", "https://www.connectedpapers.com/",
+     "以一篇相關論文建立關聯圖。記下想讀的題名或 DOI，再用稿證 search 查找候選書目。"),
+    ("find", "Scite", "https://scite.ai/",
+     "閱讀後續研究如何引用該文。用 DOI 連回出版頁核對書目，另記下支持或質疑主張的原句與頁節。"),
+    ("read", "Moonlight AI", "https://www.themoonlight.io/tw",
+     "對照原文與譯文。將核讀後的摘要、原文頁節與 DOI 分別填入 references.json 的 reading_note、locator 與 url。"),
+    ("write", "CorTeX", "https://cortex.corca.ai/",
+     "依投稿會議挑選 LaTeX 範本，核對徵稿公告。若要在稿證編譯，依 README「換投稿版型」調整後交給 build --template。"),
+    ("write", "Claude", "https://claude.ai/",
+     "選取相鄰兩段並詢問：「從前段推到後段，省略了哪個前提？請引出原句，指出需要補證據的位置。」核對後再修稿。"),
+)
+
+
 def build(input_dir, out, model=None, host="http://127.0.0.1:11434", pdf=False, template=None, allow_remote=False, journal=None):
     from .export import export_all
     from .figures import draw_figures
@@ -55,6 +69,8 @@ def main(argv=None):
     run.add_argument("--journal", help="投稿刊名或簡稱，可覆寫 project.json 的 journal")
     guide = subs.add_parser("journal", help="依刊名查投稿規範，省略刊名可列出全部期刊")
     guide.add_argument("name", nargs="?", help="刊名、簡稱，或包含投稿目標的短句")
+    resources = subs.add_parser("tools", help="依研究階段選用外部工具，並查看如何將結果帶回稿證")
+    resources.add_argument("stage", nargs="?", choices=("find", "read", "write"), help="找文獻、讀原文或寫稿")
     find = subs.add_parser("search", help="透過 Crossref 尋找候選文獻")
     find.add_argument("query")
     find.add_argument("--limit", type=int, default=6)
@@ -68,7 +84,11 @@ def main(argv=None):
     audit.add_argument("--journal", help="在審查報告引用指定刊物的投稿規範")
     args = parser.parse_args(argv)
     try:
-        if args.command == "build":
+        if args.command == "tools":
+            for stage, name, url, instructions in RESEARCH_TOOLS:
+                if args.stage is None or args.stage == stage:
+                    print(f"{name}  {url}\n{instructions}\n")
+        elif args.command == "build":
             print(build(args.input, args.out, args.model, args.ollama_url, args.pdf, args.template, args.allow_remote, args.journal))
         elif args.command == "review":
             from .review import review
