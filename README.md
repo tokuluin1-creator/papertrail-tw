@@ -8,6 +8,18 @@
 
 [看證據表](preview/evidence.csv) · [看審查筆記](preview/review.md)
 
+## 研究工具箱
+
+| 研究階段 | 開啟工具 | 在稿證裡接著做什麼 |
+| --- | --- | --- |
+| 找相關論文 | [Connected Papers](https://www.connectedpapers.com/) | 從關聯圖挑出下一篇要讀的論文，依題名用 `search` 查候選書目。 |
+| 核對引用 | [Scite](https://scite.ai/) | 查看後續研究引用該文的語境，再回出版頁核對書目與原句。 |
+| 讀英文原文 | [Moonlight AI](https://www.themoonlight.io/tw) | 對照原文與翻譯，把讀後摘要及原文頁節填回文獻卡。 |
+| 套用會議版型 | [CorTeX](https://cortex.corca.ai/) | 選好 LaTeX 範本後，依下方「換投稿版型」調整，再交給 `build --template`。 |
+| 檢查段落推論 | [Claude](https://claude.ai/) | 貼上相鄰兩段，請它指出省略的前提。回到稿件與證據表，決定要補引文或調整措辭。 |
+
+在終端機輸入 `python -m papertrail tools` 可列出全部工具及用法，也可在指令後加上 `find`、`read` 或 `write`。這些入口由作者自行開啟，稿件與文獻的傳送、回填均由作者操作。
+
 ## 指定要投稿的期刊
 
 [24 種期刊投稿規範，按刊名查閱](papertrail/journal-guides.md)
