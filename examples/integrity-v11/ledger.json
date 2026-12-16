@@ -1,0 +1,290 @@
+{
+  "schema_version": 11,
+  "manuscript_version": "SIM-v11-20261216",
+  "timeline": {
+    "submitted": "2025-05-01",
+    "accepted": "2025-06-01",
+    "published": "2025-08-01",
+    "review_date": "2026-12-16"
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "虛構導覽活動：基線意見",
+      "authors": [
+        "模擬甲"
+      ],
+      "role": "作者",
+      "year": 2025,
+      "url": "https://example.invalid/survey",
+      "doi": "10.9999/sim1",
+      "publication_date": "2025-04-20",
+      "retrieval_date": "2025-03-01",
+      "data_start": "2025-04-01",
+      "data_end": "2025-04-10",
+      "version": "正式版",
+      "origin_id": "SURVEY-A",
+      "reading_status": "僅核摘要",
+      "locator": "模擬書目第1筆"
+    },
+    {
+      "id": "S02",
+      "title": "虛構導覽活動：基線意見（轉載）",
+      "authors": [
+        "模擬乙"
+      ],
+      "url": "https://example.invalid/reprint?utm_source=demo",
+      "publication_date": "2025-05-01",
+      "retrieval_date": "2025-06-05",
+      "data_start": "2025-04-01",
+      "data_end": "2025-04-10",
+      "version": "轉載版",
+      "origin_id": "SURVEY-A",
+      "reading_status": "僅核書目",
+      "locator": "模擬書目第2筆"
+    },
+    {
+      "id": "S03",
+      "title": "虛構導覽活動的成果",
+      "authors": [
+        "模擬甲",
+        "模擬審編"
+      ],
+      "role": "編者",
+      "url": "https://chatgpt.com/c/SIMULATED-NOT-REAL",
+      "doi": "10.9999/short",
+      "publication_date": "2025-06-15",
+      "retrieval_date": "2025-06-20",
+      "data_start": "2025-04-25",
+      "data_end": "2025-06-10",
+      "version": "正式版",
+      "study_id": "STUDY-X",
+      "reading_status": "僅核書目",
+      "locator": "模擬書目第3筆",
+      "original_metadata": {
+        "title": "虛構導覽活動成果",
+        "authors": [
+          "模擬甲"
+        ],
+        "role": "作者",
+        "doi": "10.9999/short1"
+      },
+      "original_locator": "模擬出版書目對照欄（非真實原件）",
+      "reference_publication_date": "2025-06-16"
+    },
+    {
+      "id": "S04",
+      "title": "虛構導覽活動當日人數",
+      "authors": [
+        "模擬丙"
+      ],
+      "url": "https://example.invalid/day",
+      "publication_date": "2025-05-20",
+      "retrieval_date": "2025-05-21",
+      "data_start": "2025-05-20",
+      "data_end": "2025-05-20",
+      "version": "正式版",
+      "origin_id": "COUNT-B",
+      "reading_status": "已核原文相關頁段",
+      "original_locator": "模擬資料列1（虛構）",
+      "locator": "模擬書目第4筆"
+    },
+    {
+      "id": "S05",
+      "title": "未串接的教學文獻",
+      "authors": [
+        "模擬丁"
+      ],
+      "url": "https://example.invalid/unlinked",
+      "publication_date": "2025-01-01",
+      "retrieval_date": "2025-01-10",
+      "version": "正式版",
+      "reading_status": "未核實",
+      "locator": "模擬書目第5筆"
+    },
+    {
+      "id": "S06",
+      "title": "虛構導覽活動的成果預印本",
+      "authors": [
+        "模擬甲"
+      ],
+      "url": "https://example.invalid/preprint",
+      "publication_date": "2025-07-01",
+      "retrieval_date": "2025-05-10",
+      "early_version_date": "2025-05-01",
+      "version_record": "模擬存檔識別（未核）",
+      "version": "預印本",
+      "study_id": "STUDY-X",
+      "reading_status": "僅核摘要",
+      "locator": "模擬書目第6筆"
+    },
+    {
+      "id": "S07",
+      "title": "虛構閱讀課程評估",
+      "authors": [
+        "模擬研究小組"
+      ],
+      "role": "作者",
+      "year": 2025,
+      "url": "https://example.invalid/program",
+      "publication_date": "2025-08-01",
+      "retrieval_date": "2025-09-01",
+      "data_start": "2025-06-01",
+      "data_end": "2025-07-01",
+      "version": "正式版",
+      "study_id": "READING-C",
+      "reading_status": "僅核摘要",
+      "locator": "模擬書目第7筆",
+      "source_kind": "document",
+      "versions": [
+        {
+          "version": "預印本",
+          "sample_size": 80,
+          "metrics": {
+            "滿意度": 0.62
+          },
+          "conclusion": "模擬初步結果"
+        },
+        {
+          "version": "正式版",
+          "sample_size": 120,
+          "metrics": {
+            "滿意度": 0.68
+          },
+          "conclusion": "模擬修訂結果"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "日期僅知月份的模擬報告",
+      "authors": [
+        "模擬日期小組"
+      ],
+      "url": "https://example.invalid/month-only",
+      "publication_date": "2025-06",
+      "retrieval_date": null,
+      "data_start": null,
+      "data_end": "2025-06",
+      "version": "未定",
+      "reading_status": "未核實",
+      "locator": "模擬書目第8筆"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "活動後的參與者滿意度已明顯提高。",
+      "locator": "第2行",
+      "level": "受眾反應",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S01",
+          "relation": "直接支持",
+          "locator": "模擬調查摘要"
+        },
+        {
+          "id": "S02",
+          "relation": "直接支持",
+          "locator": "模擬轉載"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "statement": "三份獨立資料均證明活動造成滿意度提升。",
+      "locator": "第3行",
+      "level": "因果效果",
+      "event_date": "2025-05-20",
+      "asserted_independent_count": 3,
+      "sources": [
+        {
+          "id": "S01",
+          "relation": "直接支持",
+          "locator": "模擬調查摘要"
+        },
+        {
+          "id": "S02",
+          "relation": "直接支持",
+          "locator": "模擬轉載"
+        },
+        {
+          "id": "S03",
+          "relation": "直接支持",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "statement": "活動前的意見調查反映原先態度。",
+      "locator": "第4行",
+      "level": "背景",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S01",
+          "relation": "背景用途",
+          "locator": "模擬基線"
+        },
+        {
+          "id": "S06",
+          "relation": "背景用途",
+          "locator": "模擬預印本"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "statement": "活動當日參與人數為教學模擬值。",
+      "locator": "第5行",
+      "level": "觀察事實",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S04",
+          "relation": "直接支持",
+          "locator": "模擬資料列1"
+        }
+      ],
+      "temporal_scope": "event"
+    },
+    {
+      "id": "C05",
+      "statement": "正式版以八十份問卷得到百分之六十八的滿意度。",
+      "locator": "第6行",
+      "level": "觀察事實",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S07",
+          "relation": "直接支持",
+          "locator": "模擬正式版表1",
+          "used_version": "正式版",
+          "used_sample_size": 80,
+          "used_metrics": {
+            "滿意度": 0.68
+          }
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "statement": "資料不完整的調查僅作為後續補查線索。",
+      "locator": "第7行",
+      "level": "背景",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S08",
+          "relation": "背景用途",
+          "locator": "模擬線索紀錄"
+        }
+      ]
+    }
+  ],
+  "procedure": {
+    "method": "模擬文件分析，未提供編碼紀錄"
+  }
+}

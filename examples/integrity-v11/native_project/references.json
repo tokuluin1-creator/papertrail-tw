@@ -1,0 +1,82 @@
+[
+  {
+    "id": "R-S01",
+    "title": "虛構導覽活動：基線意見",
+    "locator": "模擬書目第1筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "虛構導覽活動：基線意見（模擬）",
+    "bibliography": "虛構導覽活動：基線意見（模擬）",
+    "url": "https://example.invalid/survey",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S02",
+    "title": "虛構導覽活動：基線意見（轉載）",
+    "locator": "模擬書目第2筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "虛構導覽活動：基線意見（轉載）（模擬）",
+    "bibliography": "虛構導覽活動：基線意見（轉載）（模擬）",
+    "url": "https://example.invalid/reprint?utm_source=demo",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S03",
+    "title": "虛構導覽活動的成果",
+    "locator": "模擬書目第3筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "虛構導覽活動的成果（模擬）",
+    "bibliography": "虛構導覽活動的成果（模擬）",
+    "url": "https://chatgpt.com/c/SIMULATED-NOT-REAL",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S04",
+    "title": "虛構導覽活動當日人數",
+    "locator": "模擬書目第4筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "虛構導覽活動當日人數（模擬）",
+    "bibliography": "虛構導覽活動當日人數（模擬）",
+    "url": "https://example.invalid/day",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S05",
+    "title": "未串接的教學文獻",
+    "locator": "模擬書目第5筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "未串接的教學文獻（模擬）",
+    "bibliography": "未串接的教學文獻（模擬）",
+    "url": "https://example.invalid/unlinked",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S06",
+    "title": "虛構導覽活動的成果預印本",
+    "locator": "模擬書目第6筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "虛構導覽活動的成果預印本（模擬）",
+    "bibliography": "虛構導覽活動的成果預印本（模擬）",
+    "url": "https://example.invalid/preprint",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S07",
+    "title": "虛構閱讀課程評估",
+    "locator": "模擬書目第7筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "虛構閱讀課程評估（模擬）",
+    "bibliography": "虛構閱讀課程評估（模擬）",
+    "url": "https://example.invalid/program",
+    "reading_status": "unverified"
+  },
+  {
+    "id": "R-S08",
+    "title": "日期僅知月份的模擬報告",
+    "locator": "模擬書目第8筆",
+    "reading_note": "完全虛構教學資料，未取得真實文獻原件。",
+    "note_citation": "日期僅知月份的模擬報告（模擬）",
+    "bibliography": "日期僅知月份的模擬報告（模擬）",
+    "url": "https://example.invalid/month-only",
+    "reading_status": "unverified"
+  }
+]

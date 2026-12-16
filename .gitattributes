@@ -1,0 +1,6 @@
+# The teaching workbook is bound to the exact bytes of these files.
+examples/integrity-v11/*.md text eol=lf
+examples/integrity-v11/*.json text eol=lf
+examples/integrity-v11/demo/*.json text eol=lf
+examples/integrity-v11/demo/*.xlsx binary
+examples/integrity-v11/demo/*.docx binary

@@ -59,8 +59,15 @@ def _cell(value):
     return "'" + value if value.lstrip().startswith(("=", "+", "-", "@")) else value
 
 
-def review(manuscript, input_dir, out, protocol=None, claims=None, journal=None):
+def review(manuscript, input_dir, out, protocol=None, claims=None, journal=None, *, ledger=None):
     """Produce a fresh review folder; never rewrite manuscript or claim verification."""
+    if ledger is not None:
+        from .review_workflow import review as combined_review
+        return combined_review(manuscript, input_dir, ledger, out, protocol, claims, journal)
+    return _review_native(manuscript, input_dir, out, protocol, claims, journal)
+
+
+def _review_native(manuscript, input_dir, out, protocol=None, claims=None, journal=None):
     manuscript = Path(manuscript).resolve()
     project = load_project(input_dir, journal)
     parent = Path(out).resolve()

@@ -1,0 +1,11 @@
+{
+  "contribution": "本例僅供程式驗證，沒有真實研究貢獻。",
+  "search_strategy": "本例不進行真實文獻檢索。",
+  "selection": "人為構造正負案例。",
+  "source_criticism": "相依來源鍵用於軟體測試。",
+  "synthesis": "未執行真實證據整合。",
+  "counterevidence": "含背景用途與日期未知的對照。",
+  "scope": "虛構民事活動，無真實結論。",
+  "ethics": "全數模擬，未使用私人審查個案。",
+  "journal_fit": "不適用：非投稿稿件。"
+}

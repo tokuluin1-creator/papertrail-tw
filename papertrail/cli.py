@@ -12,6 +12,7 @@ from .agents import Ollama, build_draft, inspect_draft, plan_sections, synthesiz
 from .crossref import search
 from .journals import catalogue, lookup
 from .materials import load_project
+from . import reconcile_integrity_v11 as reconciliation
 
 
 RESEARCH_TOOLS = (
@@ -82,6 +83,8 @@ def main(argv=None):
     audit.add_argument("--claims", type=Path, help="主張—來源對照JSON")
     audit.add_argument("-o", "--out", type=Path, default=Path("reviews"))
     audit.add_argument("--journal", help="在審查報告引用指定刊物的投稿規範")
+    audit.add_argument("--ledger", type=Path, help="提供 v11 證據清冊，另做七項檢核並建立人工覆核表")
+    reconciliation.configure_parser(subs.add_parser("reconcile", help="建立或核對同次審查的 CSV 或 Excel 人工覆核表"))
     args = parser.parse_args(argv)
     try:
         if args.command == "tools":
@@ -92,7 +95,10 @@ def main(argv=None):
             print(build(args.input, args.out, args.model, args.ollama_url, args.pdf, args.template, args.allow_remote, args.journal))
         elif args.command == "review":
             from .review import review
-            print(review(args.manuscript, args.project, args.out, args.protocol, args.claims, args.journal))
+            print(review(args.manuscript, args.project, args.out, args.protocol, args.claims,
+                         args.journal, ledger=args.ledger))
+        elif args.command == "reconcile":
+            return reconciliation.execute(args)
         elif args.command == "journal":
             if args.name is None:
                 print("\n".join(f"{j.name}（{'、'.join(j.aliases)}）" for j in catalogue()))

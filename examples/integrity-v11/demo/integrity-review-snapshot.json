@@ -1,0 +1,1618 @@
+{
+  "schema_version": 11,
+  "input_schema_version": 11,
+  "mode": "OFFLINE_TRIAGE_MANUAL_PENDING",
+  "manuscript_version": "SIM-v11-20261216",
+  "hashes": {
+    "manuscript": "8600df95114c0d12a346fe6f47fc2004d582bfe6007203fe9a709491a61fad51",
+    "ledger": "d81b0f6df5c9f76d96634b0e94339c821ec260f2a552ad41acce95765ba6d72b"
+  },
+  "coverage": "UTF-8 文字抽取；已登錄主張比對；全稿引證涵蓋未知",
+  "summary": {
+    "source_records": 8,
+    "candidate_groups": 6,
+    "bibliographic_candidate_groups": 8,
+    "confirmed_independent_sources": null,
+    "claims_registered": 6,
+    "assessed_registered_claims": 6,
+    "assessed_registered_sources": 8,
+    "manuscript_claim_total": null,
+    "full_manuscript_coverage_percent": null,
+    "coverage_status": "僅檢核已登錄範圍；未登錄主張與全文涵蓋未知",
+    "rule_flags": 41,
+    "human_gates": 7,
+    "original_source_verified_by_tool": 0,
+    "semantic_verification_completed": false,
+    "release_status": "尚待原文人工覆核；零規則提示不代表通過"
+  },
+  "axes": [
+    {
+      "axis": 1,
+      "name": "文獻真實性與書目正確性",
+      "rule_flags": 6,
+      "human_status": "待人工覆核"
+    },
+    {
+      "axis": 2,
+      "name": "正文與引文對應",
+      "rule_flags": 8,
+      "human_status": "待人工覆核"
+    },
+    {
+      "axis": 3,
+      "name": "資料時序與版本",
+      "rule_flags": 19,
+      "human_status": "待人工覆核"
+    },
+    {
+      "axis": 4,
+      "name": "來源獨立性與重複計算",
+      "rule_flags": 3,
+      "human_status": "待人工覆核"
+    },
+    {
+      "axis": 5,
+      "name": "分析架構與研究程序",
+      "rule_flags": 0,
+      "human_status": "待人工覆核"
+    },
+    {
+      "axis": 6,
+      "name": "研究缺口與貢獻",
+      "rule_flags": 1,
+      "human_status": "待人工覆核"
+    },
+    {
+      "axis": 7,
+      "name": "推論層級與全文一致性",
+      "rule_flags": 4,
+      "human_status": "待人工覆核"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "虛構導覽活動：基線意見",
+      "authors": [
+        "模擬甲"
+      ],
+      "role": "作者",
+      "year": 2025,
+      "url": "https://example.invalid/survey",
+      "doi": "10.9999/sim1",
+      "publication_date": "2025-04-20",
+      "retrieval_date": "2025-03-01",
+      "data_start": "2025-04-01",
+      "data_end": "2025-04-10",
+      "version": "正式版",
+      "origin_id": "SURVEY-A",
+      "reading_status": "僅核摘要",
+      "locator": "模擬書目第1筆",
+      "source_id": "S01",
+      "candidate_group": "S01",
+      "evidence_group": "S01",
+      "bibliographic_group": "S01",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S02",
+      "title": "虛構導覽活動：基線意見（轉載）",
+      "authors": [
+        "模擬乙"
+      ],
+      "url": "https://example.invalid/reprint?utm_source=demo",
+      "publication_date": "2025-05-01",
+      "retrieval_date": "2025-06-05",
+      "data_start": "2025-04-01",
+      "data_end": "2025-04-10",
+      "version": "轉載版",
+      "origin_id": "SURVEY-A",
+      "reading_status": "僅核書目",
+      "locator": "模擬書目第2筆",
+      "source_id": "S02",
+      "candidate_group": "S01",
+      "evidence_group": "S01",
+      "bibliographic_group": "S02",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S03",
+      "title": "虛構導覽活動的成果",
+      "authors": [
+        "模擬甲",
+        "模擬審編"
+      ],
+      "role": "編者",
+      "url": "https://chatgpt.com/c/SIMULATED-NOT-REAL",
+      "doi": "10.9999/short",
+      "publication_date": "2025-06-15",
+      "retrieval_date": "2025-06-20",
+      "data_start": "2025-04-25",
+      "data_end": "2025-06-10",
+      "version": "正式版",
+      "study_id": "STUDY-X",
+      "reading_status": "僅核書目",
+      "locator": "模擬書目第3筆",
+      "original_metadata": {
+        "title": "虛構導覽活動成果",
+        "authors": [
+          "模擬甲"
+        ],
+        "role": "作者",
+        "doi": "10.9999/short1"
+      },
+      "original_locator": "模擬出版書目對照欄（非真實原件）",
+      "reference_publication_date": "2025-06-16",
+      "source_id": "S03",
+      "candidate_group": "S03",
+      "evidence_group": "S03",
+      "bibliographic_group": "S03",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S04",
+      "title": "虛構導覽活動當日人數",
+      "authors": [
+        "模擬丙"
+      ],
+      "url": "https://example.invalid/day",
+      "publication_date": "2025-05-20",
+      "retrieval_date": "2025-05-21",
+      "data_start": "2025-05-20",
+      "data_end": "2025-05-20",
+      "version": "正式版",
+      "origin_id": "COUNT-B",
+      "reading_status": "已核原文相關頁段",
+      "original_locator": "模擬資料列1（虛構）",
+      "locator": "模擬書目第4筆",
+      "source_id": "S04",
+      "candidate_group": "S04",
+      "evidence_group": "S04",
+      "bibliographic_group": "S04",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S05",
+      "title": "未串接的教學文獻",
+      "authors": [
+        "模擬丁"
+      ],
+      "url": "https://example.invalid/unlinked",
+      "publication_date": "2025-01-01",
+      "retrieval_date": "2025-01-10",
+      "version": "正式版",
+      "reading_status": "未核實",
+      "locator": "模擬書目第5筆",
+      "source_id": "S05",
+      "candidate_group": "S05",
+      "evidence_group": "S05",
+      "bibliographic_group": "S05",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S06",
+      "title": "虛構導覽活動的成果預印本",
+      "authors": [
+        "模擬甲"
+      ],
+      "url": "https://example.invalid/preprint",
+      "publication_date": "2025-07-01",
+      "retrieval_date": "2025-05-10",
+      "early_version_date": "2025-05-01",
+      "version_record": "模擬存檔識別（未核）",
+      "version": "預印本",
+      "study_id": "STUDY-X",
+      "reading_status": "僅核摘要",
+      "locator": "模擬書目第6筆",
+      "source_id": "S06",
+      "candidate_group": "S03",
+      "evidence_group": "S03",
+      "bibliographic_group": "S06",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S07",
+      "title": "虛構閱讀課程評估",
+      "authors": [
+        "模擬研究小組"
+      ],
+      "role": "作者",
+      "year": 2025,
+      "url": "https://example.invalid/program",
+      "publication_date": "2025-08-01",
+      "retrieval_date": "2025-09-01",
+      "data_start": "2025-06-01",
+      "data_end": "2025-07-01",
+      "version": "正式版",
+      "study_id": "READING-C",
+      "reading_status": "僅核摘要",
+      "locator": "模擬書目第7筆",
+      "source_kind": "document",
+      "versions": [
+        {
+          "version": "預印本",
+          "sample_size": 80,
+          "metrics": {
+            "滿意度": 0.62
+          },
+          "conclusion": "模擬初步結果"
+        },
+        {
+          "version": "正式版",
+          "sample_size": 120,
+          "metrics": {
+            "滿意度": 0.68
+          },
+          "conclusion": "模擬修訂結果"
+        }
+      ],
+      "source_id": "S07",
+      "candidate_group": "S07",
+      "evidence_group": "S07",
+      "bibliographic_group": "S07",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    },
+    {
+      "id": "S08",
+      "title": "日期僅知月份的模擬報告",
+      "authors": [
+        "模擬日期小組"
+      ],
+      "url": "https://example.invalid/month-only",
+      "publication_date": "2025-06",
+      "retrieval_date": null,
+      "data_start": null,
+      "data_end": "2025-06",
+      "version": "未定",
+      "reading_status": "未核實",
+      "locator": "模擬書目第8筆",
+      "source_id": "S08",
+      "candidate_group": "S08",
+      "evidence_group": "S08",
+      "bibliographic_group": "S08",
+      "reading_verification": "自述狀態；工具未親讀原件"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "statement": "活動後的參與者滿意度已明顯提高。",
+      "locator": "第2行",
+      "level": "受眾反應",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S01",
+          "relation": "直接支持",
+          "locator": "模擬調查摘要"
+        },
+        {
+          "id": "S02",
+          "relation": "直接支持",
+          "locator": "模擬轉載"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "statement": "三份獨立資料均證明活動造成滿意度提升。",
+      "locator": "第3行",
+      "level": "因果效果",
+      "event_date": "2025-05-20",
+      "asserted_independent_count": 3,
+      "sources": [
+        {
+          "id": "S01",
+          "relation": "直接支持",
+          "locator": "模擬調查摘要"
+        },
+        {
+          "id": "S02",
+          "relation": "直接支持",
+          "locator": "模擬轉載"
+        },
+        {
+          "id": "S03",
+          "relation": "直接支持",
+          "locator": ""
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "statement": "活動前的意見調查反映原先態度。",
+      "locator": "第4行",
+      "level": "背景",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S01",
+          "relation": "背景用途",
+          "locator": "模擬基線"
+        },
+        {
+          "id": "S06",
+          "relation": "背景用途",
+          "locator": "模擬預印本"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "statement": "活動當日參與人數為教學模擬值。",
+      "locator": "第5行",
+      "level": "觀察事實",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S04",
+          "relation": "直接支持",
+          "locator": "模擬資料列1"
+        }
+      ],
+      "temporal_scope": "event"
+    },
+    {
+      "id": "C05",
+      "statement": "正式版以八十份問卷得到百分之六十八的滿意度。",
+      "locator": "第6行",
+      "level": "觀察事實",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S07",
+          "relation": "直接支持",
+          "locator": "模擬正式版表1",
+          "used_version": "正式版",
+          "used_sample_size": 80,
+          "used_metrics": {
+            "滿意度": 0.68
+          }
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "statement": "資料不完整的調查僅作為後續補查線索。",
+      "locator": "第7行",
+      "level": "背景",
+      "event_date": "2025-05-20",
+      "sources": [
+        {
+          "id": "S08",
+          "relation": "背景用途",
+          "locator": "模擬線索紀錄"
+        }
+      ]
+    }
+  ],
+  "claim_counts": [
+    {
+      "claim_id": "C01",
+      "linked_source_count": 2,
+      "direct_declared_count": 2,
+      "partial_declared_count": 0,
+      "background_declared_count": 0,
+      "candidate_group_upper_bound": 1,
+      "asserted_independent_count": null,
+      "confirmed_independent_count": null,
+      "count_status": "登錄相依群上限；語意、原件與獨立性未確認"
+    },
+    {
+      "claim_id": "C02",
+      "linked_source_count": 3,
+      "direct_declared_count": 3,
+      "partial_declared_count": 0,
+      "background_declared_count": 0,
+      "candidate_group_upper_bound": 2,
+      "asserted_independent_count": 3,
+      "confirmed_independent_count": null,
+      "count_status": "登錄相依群上限；語意、原件與獨立性未確認"
+    },
+    {
+      "claim_id": "C03",
+      "linked_source_count": 2,
+      "direct_declared_count": 0,
+      "partial_declared_count": 0,
+      "background_declared_count": 2,
+      "candidate_group_upper_bound": 0,
+      "asserted_independent_count": null,
+      "confirmed_independent_count": null,
+      "count_status": "登錄相依群上限；語意、原件與獨立性未確認"
+    },
+    {
+      "claim_id": "C04",
+      "linked_source_count": 1,
+      "direct_declared_count": 1,
+      "partial_declared_count": 0,
+      "background_declared_count": 0,
+      "candidate_group_upper_bound": 1,
+      "asserted_independent_count": null,
+      "confirmed_independent_count": null,
+      "count_status": "登錄相依群上限；語意、原件與獨立性未確認"
+    },
+    {
+      "claim_id": "C05",
+      "linked_source_count": 1,
+      "direct_declared_count": 1,
+      "partial_declared_count": 0,
+      "background_declared_count": 0,
+      "candidate_group_upper_bound": 1,
+      "asserted_independent_count": null,
+      "confirmed_independent_count": null,
+      "count_status": "登錄相依群上限；語意、原件與獨立性未確認"
+    },
+    {
+      "claim_id": "C06",
+      "linked_source_count": 1,
+      "direct_declared_count": 0,
+      "partial_declared_count": 0,
+      "background_declared_count": 1,
+      "candidate_group_upper_bound": 0,
+      "asserted_independent_count": null,
+      "confirmed_independent_count": null,
+      "count_status": "登錄相依群上限；語意、原件與獨立性未確認"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "C01",
+      "manuscript_locator": "第2行",
+      "statement": "活動後的參與者滿意度已明顯提高。",
+      "level": "受眾反應",
+      "source_id": "S01",
+      "source_locator": "模擬調查摘要",
+      "relation_declared": "直接支持",
+      "reading_declared": "僅核摘要",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S01",
+      "bibliographic_group": "S01",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "登錄資料全早於事件；支持用途待核",
+      "used_version": "正式版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C01",
+      "manuscript_locator": "第2行",
+      "statement": "活動後的參與者滿意度已明顯提高。",
+      "level": "受眾反應",
+      "source_id": "S02",
+      "source_locator": "模擬轉載",
+      "relation_declared": "直接支持",
+      "reading_declared": "僅核書目",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S01",
+      "bibliographic_group": "S02",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "登錄資料全早於事件；支持用途待核",
+      "used_version": "轉載版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C02",
+      "manuscript_locator": "第3行",
+      "statement": "三份獨立資料均證明活動造成滿意度提升。",
+      "level": "因果效果",
+      "source_id": "S01",
+      "source_locator": "模擬調查摘要",
+      "relation_declared": "直接支持",
+      "reading_declared": "僅核摘要",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S01",
+      "bibliographic_group": "S01",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "登錄資料全早於事件；支持用途待核",
+      "used_version": "正式版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C02",
+      "manuscript_locator": "第3行",
+      "statement": "三份獨立資料均證明活動造成滿意度提升。",
+      "level": "因果效果",
+      "source_id": "S02",
+      "source_locator": "模擬轉載",
+      "relation_declared": "直接支持",
+      "reading_declared": "僅核書目",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S01",
+      "bibliographic_group": "S02",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "登錄資料全早於事件；支持用途待核",
+      "used_version": "轉載版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C02",
+      "manuscript_locator": "第3行",
+      "statement": "三份獨立資料均證明活動造成滿意度提升。",
+      "level": "因果效果",
+      "source_id": "S03",
+      "source_locator": "",
+      "relation_declared": "直接支持",
+      "reading_declared": "僅核書目",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S03",
+      "bibliographic_group": "S03",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "登錄資料期跨事件；未拆分事前事後",
+      "used_version": "正式版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C03",
+      "manuscript_locator": "第4行",
+      "statement": "活動前的意見調查反映原先態度。",
+      "level": "背景",
+      "source_id": "S01",
+      "source_locator": "模擬基線",
+      "relation_declared": "背景用途",
+      "reading_declared": "僅核摘要",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S01",
+      "bibliographic_group": "S01",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "未作事件時序判定：背景、範圍未指定或非支持用途",
+      "used_version": "正式版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C03",
+      "manuscript_locator": "第4行",
+      "statement": "活動前的意見調查反映原先態度。",
+      "level": "背景",
+      "source_id": "S06",
+      "source_locator": "模擬預印本",
+      "relation_declared": "背景用途",
+      "reading_declared": "僅核摘要",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S03",
+      "bibliographic_group": "S06",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "未作事件時序判定：背景、範圍未指定或非支持用途",
+      "used_version": "預印本",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C04",
+      "manuscript_locator": "第5行",
+      "statement": "活動當日參與人數為教學模擬值。",
+      "level": "觀察事實",
+      "source_id": "S04",
+      "source_locator": "模擬資料列1",
+      "relation_declared": "直接支持",
+      "reading_declared": "已核原文相關頁段",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S04",
+      "bibliographic_group": "S04",
+      "temporal_scope_declared": "event",
+      "temporal": "已比較登錄日期，未見起迄逆序；資料適用性仍待原文覆核",
+      "used_version": "正式版",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C05",
+      "manuscript_locator": "第6行",
+      "statement": "正式版以八十份問卷得到百分之六十八的滿意度。",
+      "level": "觀察事實",
+      "source_id": "S07",
+      "source_locator": "模擬正式版表1",
+      "relation_declared": "直接支持",
+      "reading_declared": "僅核摘要",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S07",
+      "bibliographic_group": "S07",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "已比較登錄日期，未見起迄逆序；資料適用性仍待原文覆核",
+      "used_version": "正式版",
+      "used_sample_size": 80,
+      "used_metrics": {
+        "滿意度": 0.68
+      },
+      "human_support": "尚待核實"
+    },
+    {
+      "claim_id": "C06",
+      "manuscript_locator": "第7行",
+      "statement": "資料不完整的調查僅作為後續補查線索。",
+      "level": "背景",
+      "source_id": "S08",
+      "source_locator": "模擬線索紀錄",
+      "relation_declared": "背景用途",
+      "reading_declared": "未核實",
+      "reading_verification": "僅登錄人員自述；工具未親讀",
+      "group": "S08",
+      "bibliographic_group": "S08",
+      "temporal_scope_declared": "unspecified",
+      "temporal": "未作事件時序判定：背景、範圍未指定或非支持用途",
+      "used_version": "未定",
+      "used_sample_size": null,
+      "used_metrics": {},
+      "human_support": "尚待核實"
+    }
+  ],
+  "findings": [
+    {
+      "id": "I001",
+      "axis": 3,
+      "code": "RETRIEVAL_BEFORE_PUBLICATION",
+      "location": "模擬書目第1筆",
+      "claim_id": "",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "",
+      "reason": "登錄檢索日比出版日早 50 天",
+      "action": "查預印本、典藏與誤植；此差異不判不端",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "551f46bf8ad1a3d07a324ea6ebd9d6e3d564d97ffc1fa5d6b2693943727922db"
+    },
+    {
+      "id": "I002",
+      "axis": 3,
+      "code": "AFTER_ACCEPTANCE",
+      "location": "模擬書目第2筆",
+      "claim_id": "",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "",
+      "reason": "登錄檢索日晚於採用日期",
+      "action": "分辨重查、校稿與新增證據，回查修訂紀錄",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "4f90fc171a3b36f90ba48cf0718dfd28a44041e75c0cfa91800f7453141ea920"
+    },
+    {
+      "id": "I003",
+      "axis": 3,
+      "code": "AFTER_ACCEPTANCE",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "登錄檢索日晚於採用日期",
+      "action": "分辨重查、校稿與新增證據，回查修訂紀錄",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "b4a39038734a8e1de1cb1714e087cc0c688ec7d295adbf47884ffc12f09fa271"
+    },
+    {
+      "id": "I004",
+      "axis": 1,
+      "code": "AI_CONVERSATION_URL",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "對話網址不能作出版原件識別",
+      "action": "找可核原件與引用頁段；此欄不推定文獻虛構",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "b663fdc9bc59627914ea8bf0d1550b76aab5cebab8a05d35541867c2f4845cf8"
+    },
+    {
+      "id": "I005",
+      "axis": 1,
+      "code": "METADATA_MISMATCH",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "title 與另行登錄的比對書目不同",
+      "action": "人工核原件、署名角色及版次；兩組登錄資料皆未經程式核證",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "95187dc7a97fcd1aba1e2826a51b4480501659beaeccfc2e11c77b0e1651f1c0"
+    },
+    {
+      "id": "I006",
+      "axis": 1,
+      "code": "METADATA_MISMATCH",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "authors 與另行登錄的比對書目不同",
+      "action": "人工核原件、署名角色及版次；兩組登錄資料皆未經程式核證",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "2d25dd550de4d4807ef731b18860885e2bc2b94249536d665558fe3e13ffadca"
+    },
+    {
+      "id": "I007",
+      "axis": 1,
+      "code": "METADATA_MISMATCH",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "role 與另行登錄的比對書目不同",
+      "action": "人工核原件、署名角色及版次；兩組登錄資料皆未經程式核證",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "3e98cec273635aa3dd0730df778148eb66a66d9d5929ec082ca0866669cdc819"
+    },
+    {
+      "id": "I008",
+      "axis": 1,
+      "code": "METADATA_MISMATCH",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "doi 與另行登錄的比對書目不同",
+      "action": "人工核原件、署名角色及版次；兩組登錄資料皆未經程式核證",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "b6ee1e650d3146b8bcccaf41a6f8993d2b38bfe3c1d3e6a26d7f5765e48a30cc"
+    },
+    {
+      "id": "I009",
+      "axis": 1,
+      "code": "PUBLICATION_MISMATCH",
+      "location": "模擬書目第3筆",
+      "claim_id": "",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "",
+      "reason": "兩筆登錄出版日期不同",
+      "action": "區分出版、更新與網頁日期並核原件",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "e13d67f60e95dc882815b1b0223a04dc30b87fed08cd75da038439cbffa7c865"
+    },
+    {
+      "id": "I010",
+      "axis": 3,
+      "code": "EARLY_VERSION_VERIFY",
+      "location": "模擬書目第6筆",
+      "claim_id": "",
+      "source_ids": [
+        "S06"
+      ],
+      "excerpt": "",
+      "reason": "檢索早於出版；有早期版本登錄但未核原件",
+      "action": "比對早期版本存檔及實際使用的資料",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "fb5b00467f0f0453bb50768e7a5d2f280b8210ef2a04f651619024e1ed526a91"
+    },
+    {
+      "id": "I011",
+      "axis": 3,
+      "code": "AFTER_ACCEPTANCE",
+      "location": "模擬書目第7筆",
+      "claim_id": "",
+      "source_ids": [
+        "S07"
+      ],
+      "excerpt": "",
+      "reason": "登錄檢索日晚於採用日期",
+      "action": "分辨重查、校稿與新增證據，回查修訂紀錄",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "731b18523086090e964a6de0c812c8a85159780ac1d4481271e1f0973ea441c9"
+    },
+    {
+      "id": "I012",
+      "axis": 3,
+      "code": "DATE_PRECISION",
+      "location": "模擬書目第8筆",
+      "claim_id": "",
+      "source_ids": [
+        "S08"
+      ],
+      "excerpt": "",
+      "reason": "publication_date 僅有年或月精度，不能作日序比較",
+      "action": "保留原精度；補可追溯日期才比較日序",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "e355d48b49acc2e093f650310fdff78f4747294df360687965260d87777758e8"
+    },
+    {
+      "id": "I013",
+      "axis": 3,
+      "code": "DATE_PRECISION",
+      "location": "模擬書目第8筆",
+      "claim_id": "",
+      "source_ids": [
+        "S08"
+      ],
+      "excerpt": "",
+      "reason": "data_end 僅有年或月精度，不能作日序比較",
+      "action": "保留原精度；補可追溯日期才比較日序",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "32a43f412d63b10a835ce4b240965033b2de922bdcbf6236145494bc3a8fa837"
+    },
+    {
+      "id": "I014",
+      "axis": 3,
+      "code": "DATE_MISSING",
+      "location": "模擬書目第8筆",
+      "claim_id": "",
+      "source_ids": [
+        "S08"
+      ],
+      "excerpt": "",
+      "reason": "出版或檢索日期不足以比較完整日序",
+      "action": "回查日期與精度；無法比較保留未知",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "9e40e88f8841ff21c7169fda37be4c354af5a455008811c30cac43c6b8a083a6"
+    },
+    {
+      "id": "I015",
+      "axis": 4,
+      "code": "DEPENDENT_KEYS",
+      "location": "來源 S01, S02",
+      "claim_id": "",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "excerpt": "",
+      "reason": "共同 origin_id 顯示登錄的研究或原始證據相依",
+      "action": "核原始資料與版本鏈；合併群是待核上限，非獨立性認證",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "9b35194c0677bf771e29b2a45c0a68e4c00b77c910b573e90af957400750732b"
+    },
+    {
+      "id": "I016",
+      "axis": 4,
+      "code": "DEPENDENT_KEYS",
+      "location": "來源 S03, S06",
+      "claim_id": "",
+      "source_ids": [
+        "S03",
+        "S06"
+      ],
+      "excerpt": "",
+      "reason": "共同 study_id 顯示登錄的研究或原始證據相依",
+      "action": "核原始資料與版本鏈；合併群是待核上限，非獨立性認證",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "b3e9e43f456f609dd302497f96ee8eb15e3a6838d154b34abf54b23e53e3e799"
+    },
+    {
+      "id": "I017",
+      "axis": 3,
+      "code": "PRE_EVENT_DATA",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "登錄支持資料迄日早於事件；不能據此確認事件或事後觀察",
+      "action": "核主張時間語意；如僅作基線或背景須明列並補適用證據",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "3160b350af94445ba03612d0d4066c14c19b581e4f55b644ca801d5d87a997e7"
+    },
+    {
+      "id": "I018",
+      "axis": 3,
+      "code": "PRE_EVENT_PUBLICATION",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "登錄出版日期早於事件，而連結宣稱支持時間相關主張",
+      "action": "核是否後續更新、事前預期或僅背景；不可由出版日推定資料期",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "eea342a2a181ac47056c46f3b760cbdf82f29aea175102693b84384ce4c0ea77"
+    },
+    {
+      "id": "I019",
+      "axis": 2,
+      "code": "DIRECT_SUPPORT_UNVERIFIED",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "直接支持只是登錄；缺已核相關原文及可追溯定位的完整自述",
+      "action": "核原文語境、限制與支持程度；自述完整仍非程式認證",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "f1ea4a1fb8c8e519316208654dd876eba59f725ad7e684156ed621b1f7d129bd"
+    },
+    {
+      "id": "I020",
+      "axis": 3,
+      "code": "PRE_EVENT_DATA",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "登錄支持資料迄日早於事件；不能據此確認事件或事後觀察",
+      "action": "核主張時間語意；如僅作基線或背景須明列並補適用證據",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "ef42b6885929d7f0015c0aaea4573b4162e1f371b68aa51198e9d9c157d9c81d"
+    },
+    {
+      "id": "I021",
+      "axis": 3,
+      "code": "PRE_EVENT_PUBLICATION",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "登錄出版日期早於事件，而連結宣稱支持時間相關主張",
+      "action": "核是否後續更新、事前預期或僅背景；不可由出版日推定資料期",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "8d94f55712c0e00e3c5913ce7d24ff25a6c3f8d81248494217d1f5ff9feb46be"
+    },
+    {
+      "id": "I022",
+      "axis": 2,
+      "code": "DIRECT_SUPPORT_UNVERIFIED",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "直接支持只是登錄；缺已核相關原文及可追溯定位的完整自述",
+      "action": "核原文語境、限制與支持程度；自述完整仍非程式認證",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "92844ead2040797a3e28e561480f66f3c88107dd73d2155e0a09c5b057dca32a"
+    },
+    {
+      "id": "I023",
+      "axis": 7,
+      "code": "INFERENCE_REVIEW",
+      "location": "第2行",
+      "claim_id": "C01",
+      "source_ids": [],
+      "excerpt": "活動後的參與者滿意度已明顯提高。",
+      "reason": "登錄含較高層級推論；程式無法確認設計及證據充分性",
+      "action": "核原始受眾資料、反例、因果識別與外推；模擬不得直接套為真實效果",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "8f1ee26a2f913c76c3237151328fb801ecb1f986d30f792c3c24979dc3655112"
+    },
+    {
+      "id": "I024",
+      "axis": 3,
+      "code": "PRE_EVENT_DATA",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "登錄支持資料迄日早於事件；不能據此確認事件或事後觀察",
+      "action": "核主張時間語意；如僅作基線或背景須明列並補適用證據",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "1fa2961d018a1573f26210df2b0f07adf5c5756392dc0ad6cbc5b4214b4e8c66"
+    },
+    {
+      "id": "I025",
+      "axis": 3,
+      "code": "PRE_EVENT_PUBLICATION",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "登錄出版日期早於事件，而連結宣稱支持時間相關主張",
+      "action": "核是否後續更新、事前預期或僅背景；不可由出版日推定資料期",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "426977e01dcb2e123a6bf776226e3139b809dbbbe00176dfea2e6374f61d493f"
+    },
+    {
+      "id": "I026",
+      "axis": 2,
+      "code": "DIRECT_SUPPORT_UNVERIFIED",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S01"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "直接支持只是登錄；缺已核相關原文及可追溯定位的完整自述",
+      "action": "核原文語境、限制與支持程度；自述完整仍非程式認證",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "d5147f74ced5148f18504c92247c45754421e18f9af409ef74d0cd6a594094ff"
+    },
+    {
+      "id": "I027",
+      "axis": 3,
+      "code": "PRE_EVENT_DATA",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "登錄支持資料迄日早於事件；不能據此確認事件或事後觀察",
+      "action": "核主張時間語意；如僅作基線或背景須明列並補適用證據",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "def4b8a7c5abb52594f068b07f1a997b6661da378fa4d064b1ffedcab76cd896"
+    },
+    {
+      "id": "I028",
+      "axis": 3,
+      "code": "PRE_EVENT_PUBLICATION",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "登錄出版日期早於事件，而連結宣稱支持時間相關主張",
+      "action": "核是否後續更新、事前預期或僅背景；不可由出版日推定資料期",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "c275a89ea2ea6e27eb7f60a6c4c50548edf872fb81cc0f9a65180938142fe42e"
+    },
+    {
+      "id": "I029",
+      "axis": 2,
+      "code": "DIRECT_SUPPORT_UNVERIFIED",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S02"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "直接支持只是登錄；缺已核相關原文及可追溯定位的完整自述",
+      "action": "核原文語境、限制與支持程度；自述完整仍非程式認證",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "8cb000f86ceccb9e0f9656aeabecfe8da5bfb3a2e9d36e9015a5e15569317fb6"
+    },
+    {
+      "id": "I030",
+      "axis": 3,
+      "code": "CROSS_EVENT_DATA",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "登錄資料期間跨事件；混合期間不等於事後效果",
+      "action": "分拆事前與事後樣本、觀察及識別設計",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "039ecf44dba5a4c48ac2e5ff60e802f1e7a6dc32d89c8ad0468fa4fa8082a5d4"
+    },
+    {
+      "id": "I031",
+      "axis": 2,
+      "code": "LINK_LOCATOR_MISSING",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "未登錄主張所涉原文頁段",
+      "action": "補實際頁節、表格或資料列",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "168876f7f56b4669bb24cd881b4d75011ff0153bf904cf439bce250737e13f1f"
+    },
+    {
+      "id": "I032",
+      "axis": 2,
+      "code": "DIRECT_SUPPORT_UNVERIFIED",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S03"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "直接支持只是登錄；缺已核相關原文及可追溯定位的完整自述",
+      "action": "核原文語境、限制與支持程度；自述完整仍非程式認證",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "68382bd06bfa75f9f6da5603dc04384d7e2f0a3eded805dc102ef0fa5957d5e4"
+    },
+    {
+      "id": "I033",
+      "axis": 4,
+      "code": "COUNT_OVERSTATED",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "宣稱 3 個獨立證據，依直接支持登錄及原始來源群至多 2 群",
+      "action": "核共同資料及獨立性；程式上限並非確認可用數",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "33bbfafec17a35805708377ccfdbad5ee0113d521b25d2a20a151e4cae46f4e2"
+    },
+    {
+      "id": "I034",
+      "axis": 7,
+      "code": "INFERENCE_REVIEW",
+      "location": "第3行",
+      "claim_id": "C02",
+      "source_ids": [],
+      "excerpt": "三份獨立資料均證明活動造成滿意度提升。",
+      "reason": "登錄含較高層級推論；程式無法確認設計及證據充分性",
+      "action": "核原始受眾資料、反例、因果識別與外推；模擬不得直接套為真實效果",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "36d653250778268b422f167196c8f646208cf09feb1cded1df93433a87c79dbc"
+    },
+    {
+      "id": "I035",
+      "axis": 3,
+      "code": "TEMPORAL_SCOPE_UNSPECIFIED",
+      "location": "第6行",
+      "claim_id": "C05",
+      "source_ids": [],
+      "excerpt": "正式版以八十份問卷得到百分之六十八的滿意度。",
+      "reason": "觀察事實已登錄事件日期，但未說明是背景、事件或事後事實",
+      "action": "人工判讀原句後填 temporal_scope；程式不猜語意",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "58ade606851c96f6fff7ec54009f0bc1d2e9ebb3854a4652023b0acc77420b78"
+    },
+    {
+      "id": "I036",
+      "axis": 2,
+      "code": "DIRECT_SUPPORT_UNVERIFIED",
+      "location": "第6行",
+      "claim_id": "C05",
+      "source_ids": [
+        "S07"
+      ],
+      "excerpt": "正式版以八十份問卷得到百分之六十八的滿意度。",
+      "reason": "直接支持只是登錄；缺已核相關原文及可追溯定位的完整自述",
+      "action": "核原文語境、限制與支持程度；自述完整仍非程式認證",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "8d16ef6fbba5ff26f3313c6f89258534298c6d899bcbc5b19b5fca6000d4d47f"
+    },
+    {
+      "id": "I037",
+      "axis": 3,
+      "code": "VERSION_SAMPLE_MISMATCH",
+      "location": "第6行",
+      "claim_id": "C05",
+      "source_ids": [
+        "S07"
+      ],
+      "excerpt": "正式版以八十份問卷得到百分之六十八的滿意度。",
+      "reason": "連結宣稱使用 正式版，但使用樣本數 80 與該版登錄 120 不同；使用值與其他版「預印本」相同",
+      "action": "核版本與分析樣本定義；數值不同本身不代表不端",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "核心或主要結論須優先核對",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "5e0b96ad549592ef32cac920875a66b8502766a4d70956bc2cb3693bfe623d9f"
+    },
+    {
+      "id": "I038",
+      "axis": 2,
+      "code": "UNLINKED_REFERENCE",
+      "location": "模擬書目第5筆",
+      "claim_id": "",
+      "source_ids": [
+        "S05"
+      ],
+      "excerpt": "",
+      "reason": "來源未連到任何已登錄主張",
+      "action": "雙向比對全文、註腳及圖表；未登錄不代表原稿必然未引用",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "程式初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "dab579868921331cf5a3cc394bc5095260f90eb244aabc7a63f9000c8fbf5d7e"
+    },
+    {
+      "id": "I039",
+      "axis": 6,
+      "code": "PROCEDURE_MISSING",
+      "location": "研究程序/gap",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "未登錄相關材料或說明",
+      "action": "補適用依據或不適用理由，人工核其內容",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "168a9869e1c993d30b581d8e0c9447aa286330938187e4f1b2b405e88df2d000"
+    },
+    {
+      "id": "I040",
+      "axis": 7,
+      "code": "PROCEDURE_MISSING",
+      "location": "研究程序/consistency",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "未登錄相關材料或說明",
+      "action": "補適用依據或不適用理由，人工核其內容",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "5051db75abcbe3f8d332cb59c36819733a7f30d835b77139d58823cbfb4d9707"
+    },
+    {
+      "id": "I041",
+      "axis": 7,
+      "code": "PROCEDURE_MISSING",
+      "location": "研究程序/counterevidence",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "未登錄相關材料或說明",
+      "action": "補適用依據或不適用理由，人工核其內容",
+      "priority": "P2",
+      "state": "資料不足",
+      "review_kind": "資料完整性初篩",
+      "human_status": "待人工覆核",
+      "impact": "可追溯性或局部論證待核",
+      "machine_observation": "登錄欄位的規則結果；原件與語意未核實",
+      "finding_sha256": "e27540d9a64edb8b23e06260e1040ce6ff66650ef616dbe775ae830e121615d1"
+    },
+    {
+      "id": "H01",
+      "axis": 1,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "核出版原件、署名角色、題名、卷期頁、DOI與網址；存在性與核讀程度分記。",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "9c61f59f99e57fd985ea0ef788cc6e4ff5aba6931695c5e51d568e34db5c65fa"
+    },
+    {
+      "id": "H02",
+      "axis": 2,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "逐句核原文頁段、語境、限制及雙向引註；書目、摘要及自述核讀均不替代原文。",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "43df60126e4a744f2906b841d31ec1873497b45a352fd37bde57e51727f056d2"
+    },
+    {
+      "id": "H03",
+      "axis": 3,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "核事件、資料期間、版本、出版、檢索及稿件歷程；對照各版樣本、數值及結論。",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "75b9a05b403f2ea46727b2de83ec2ecc32b7518882b6b992ded5b72c1b3130d6"
+    },
+    {
+      "id": "H04",
+      "axis": 4,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "比對轉載、版本、資料集與圖片的原始來源；文獻識別與證據獨立性分開核。",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "9e123a5d952d0775a8b98f79969a998b1ae79b2bdc2a9e0f7ac8944bd6d933d4"
+    },
+    {
+      "id": "H05",
+      "axis": 5,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "核概念、指標、文獻頁段、材料、編碼、反例及研究類型適用程序。",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "8b6bc32ae77758c5db774abc3710cc394b0c1dd7962040ae62f70013d0a1f91a"
+    },
+    {
+      "id": "H06",
+      "axis": 6,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "核最直接相關研究、反例與新增貢獻；檢索不足不等於沒有研究。",
+      "priority": "P2",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "b803999139ad99e22241e13948c5b6ef80a780bab9f8187e154f1a5659387e3a"
+    },
+    {
+      "id": "H07",
+      "axis": 7,
+      "code": "HUMAN_GATE",
+      "location": "全稿／七項固定審查",
+      "claim_id": "",
+      "source_ids": [],
+      "excerpt": "",
+      "reason": "程式未核實原件與語意；必須保留原文人工覆核",
+      "action": "核雙語摘要、正文、圖表與結論；區分事實、意圖、反應、相關、因果及模擬。",
+      "priority": "P1",
+      "state": "待查證",
+      "review_kind": "原文人工覆核",
+      "human_status": "待人工覆核",
+      "impact": "依人工核對與研究類型判定",
+      "machine_observation": "未執行原文人工覆核",
+      "finding_sha256": "c73bfbc99f0e869634387856f75ccdd0e58412d83e4869b4a63b64fdd19ffb8a"
+    }
+  ],
+  "reviewer_questions": [
+    {
+      "question": "事件或事後效果的資料何時取得，跨事件樣本有無拆分？",
+      "reason": "出版日期與資料蒐集日期不同，完整日期也不能證明因果",
+      "retrieve": "原始資料期間、事件紀錄、分期樣本及識別設計"
+    },
+    {
+      "question": "多個書目是否是同一研究、轉載或共享資料？",
+      "reason": "共同 DOI、網頁、圖片或資料集可能只是共同載體",
+      "retrieve": "各版全文、原始資料 ID、證據單位及轉載鏈"
+    },
+    {
+      "question": "主張所用版本、樣本、數值及結論是否與原文相符，足以支持研究架構與貢獻？",
+      "reason": "各版更新不可混用；程式未親讀，也未裁定語意、程序或推論充分性",
+      "retrieve": "各版原文表格、樣本定義、分母、單位、修訂紀錄、反例、相關研究、雙語摘要及結論"
+    }
+  ],
+  "limitations": [
+    "完全離線，未聯網核證，未判定研究不端、造假或 AI 代寫。",
+    "核讀狀態、支持關係與比較書目均為人員登錄；程式不宣稱親讀或查證原件。",
+    "日期與版本規則只比較欄位；未知日期、語意、單位及分析樣本須人工核對。",
+    "共同 DOI、URL 或內容雜湊只建立書目候選群；登錄原始資料或研究 ID 建立待核證據相依群。",
+    "同一研究可能含多個分析，來源群上限不是實際獨立證據認證。",
+    "僅處理已登錄主張；全文、註腳、圖像及未登錄主張涵蓋未知。",
+    "直接 API audit 可不供輸入雜湊；正式 run 輸出強制綁定兩輸入位元組。",
+    "不自動改稿、不接受決策；七項原文人工覆核不因零規則提示而關閉。"
+  ]
+}

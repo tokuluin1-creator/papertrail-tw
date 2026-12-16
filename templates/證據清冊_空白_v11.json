@@ -1,0 +1,18 @@
+{
+  "schema_version": 11,
+  "manuscript_version": "待填_請改為本次原稿版本",
+  "timeline": {
+    "submitted": null,
+    "accepted": null,
+    "published": null,
+    "review_date": null
+  },
+  "sources": [],
+  "claims": [],
+  "procedure": {
+    "method": null,
+    "gap": null,
+    "consistency": null,
+    "counterevidence": null
+  }
+}

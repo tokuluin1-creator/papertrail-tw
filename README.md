@@ -8,6 +8,24 @@
 
 [看證據表](preview/evidence.csv) · [看審查筆記](preview/review.md)
 
+## 完稿前的七項檢核
+
+稿件寫「活動後滿意度提高」，引用的問卷卻在活動前就收完了。這筆資料可以說明參與者原先的看法，至於活動有沒有效果，還要回查事後的觀察紀錄。
+
+在 `review` 加上 `--ledger`，稿證就會比對這類時序問題、同一資料重複計數、不同版本的樣本數與引文定位。下例用虛構的圖書館活動試跑，會得到 41 則初篩提示及 7 項須核對原文的問題。未提供 `--ledger` 時，原有指令和報告格式維持不變。
+
+```sh
+python -m papertrail review examples/integrity-v11/manuscript.md \
+  --project examples/integrity-v11/native_project \
+  --protocol examples/integrity-v11/native_project/review-protocol.json \
+  --claims examples/integrity-v11/native_project/claims.json \
+  --ledger examples/integrity-v11/ledger.json --out reviews
+```
+
+打開指令回傳的資料夾，在 `handoff/integrity-decisions-v11.csv` 逐項記下查核理由與原文頁段。用 `reconcile validate` 核對版本時，稿件或清冊一旦變更，舊表便無法沿用。審查全程離線，程式不會改寫稿件。
+
+[操作與回匯說明](docs/review-first.md#七項檢核與人工覆核) · [欄位定義與判讀](docs/v11_schema_and_review.md) · [空白清冊](templates/證據清冊_空白_v11.json) · [Word 示範表](examples/integrity-v11/demo/稿證_v11_完稿審查表.docx?raw=true) · [Excel 示範清冊](examples/integrity-v11/demo/稿證_v11_證據與人工覆核清冊.xlsx?raw=true)
+
 ## 研究工具箱
 
 | 研究階段 | 開啟工具 | 在稿證裡接著做什麼 |

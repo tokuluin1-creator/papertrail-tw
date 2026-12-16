@@ -1,0 +1,94 @@
+[
+  {
+    "id": "C01",
+    "statement": "活動後的參與者滿意度已明顯提高。",
+    "manuscript_locator": "第2行",
+    "sources": [
+      {
+        "id": "R-S01",
+        "relation": "supports",
+        "locator": "模擬調查摘要"
+      },
+      {
+        "id": "R-S02",
+        "relation": "supports",
+        "locator": "模擬轉載"
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "statement": "三份獨立資料均證明活動造成滿意度提升。",
+    "manuscript_locator": "第3行",
+    "sources": [
+      {
+        "id": "R-S01",
+        "relation": "supports",
+        "locator": "模擬調查摘要"
+      },
+      {
+        "id": "R-S02",
+        "relation": "supports",
+        "locator": "模擬轉載"
+      },
+      {
+        "id": "R-S03",
+        "relation": "supports",
+        "locator": ""
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "statement": "活動前的意見調查反映原先態度。",
+    "manuscript_locator": "第4行",
+    "sources": [
+      {
+        "id": "R-S01",
+        "relation": "context",
+        "locator": "模擬基線"
+      },
+      {
+        "id": "R-S06",
+        "relation": "context",
+        "locator": "模擬預印本"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "statement": "活動當日參與人數為教學模擬值。",
+    "manuscript_locator": "第5行",
+    "sources": [
+      {
+        "id": "R-S04",
+        "relation": "supports",
+        "locator": "模擬資料列1"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "statement": "正式版以八十份問卷得到百分之六十八的滿意度。",
+    "manuscript_locator": "第6行",
+    "sources": [
+      {
+        "id": "R-S07",
+        "relation": "supports",
+        "locator": "模擬正式版表1"
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "statement": "資料不完整的調查僅作為後續補查線索。",
+    "manuscript_locator": "第7行",
+    "sources": [
+      {
+        "id": "R-S08",
+        "relation": "context",
+        "locator": "模擬線索紀錄"
+      }
+    ]
+  }
+]

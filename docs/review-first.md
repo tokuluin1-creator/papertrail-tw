@@ -13,6 +13,84 @@ python -m papertrail review my-manuscript.md --project my-research \
 
 現在也產生可離線直接開啟的 **`review.html`**，優先顯示匿名風險、需處理事項、核讀狀態及登記主張的來源關係。沒有外部腳本、字型或追蹤。數量不是品質分數，也不估計全稿查核覆蓋率；同一來源重複被引只計一個來源ID，不保證不同ID就是獨立證據。`decisions.csv` 為待作者填寫的決策表，不會自動採納或回寫修改。
 
+## 七項檢核與人工覆核
+
+有了稿件與研究材料，可按[七項檢核的欄位說明](v11_schema_and_review.md)填寫[空白清冊](../templates/證據清冊_空白_v11.json)。把使用的版本、樣本數和頁段記在各主張所引用的來源下。同一篇研究可以支撐幾個不同主張，每處原文及使用方式都要分開查核。
+
+| 選項 | 用途 |
+|---|---|
+| `--project` | 指定研究材料目錄，含 `project.json` 及研究筆記、書目卡或數據。 |
+| `--protocol` 和 `--claims` | 可選。提供研究程序及主張對照資料，供既有審查功能使用。 |
+| `--ledger` | 啟用七項檢核。清冊包含來源、主張、時序及版本。它與 `--claims` 採用不同格式。 |
+| `--journal` | 可選。依刊名載入投稿規範，優先於專案內設定。 |
+
+### 試跑圖書館活動範例
+
+以下指令在儲存庫根目錄以 Bash 執行。正式審查時，原稿、清冊及研究資料請留在私人目錄，輸出另選不與材料重疊的位置。稿件與清冊各以 32 MiB 為限。請使用實際檔案及目錄，避免符號連結。
+
+```sh
+EX=examples/integrity-v11
+RUN=$(python -m papertrail review "$EX/manuscript.md" \
+  --project "$EX/native_project" --ledger "$EX/ledger.json" \
+  --protocol "$EX/native_project/review-protocol.json" \
+  --claims "$EX/native_project/claims.json" --out reviews)
+echo "$RUN"
+```
+
+成功後，`workflow.json` 記下本次檔案的 SHA-256 與報告位置。兩次檢核讀取同一份暫存稿件，輸出前會比對原件並移除暫存輸入。若稿件或清冊有改動，請重跑審查。
+
+| 位置 | 查閱重點 |
+|---|---|
+| `native/` 下的當次資料夾 | 在 `review.html` 查匿名風險、已登記的主張與文獻核讀狀態。原有的 `decisions.csv` 只對應這份審查。 |
+| `integrity/` 下的當次資料夾 | `findings.csv` 列出七項檢核結果，`source-groups.csv` 和 `claim-evidence.csv` 可追查同源資料與主張。完整報告為 `integrity-review.json`。 |
+| `handoff/` | 保存本次報告的逐位元副本、綁定檔及 26 欄人工決策表。每次執行都建立新的綁定碼。 |
+
+範例中，主張 C05 引用正式版，填入的樣本數卻是預印本的 80 份，正式版清冊登錄為 120 份。程式會列出差異，接著要查明兩個數字是否對應相同的分析樣本。即使所有欄位一致，原文能否支持結論仍由審查人判讀。
+
+### 回匯本次決策表
+
+保留前 10 欄的原值，在後 16 欄記下實際核閱範圍、判定、頁段、理由及待查事項。若使用 Excel，請以文字格式匯入全部欄位，工作表命名為「人工決策」，欄名自 B5 至 AA5，資料從 B6 開始。日期填 `YYYY-MM-DD` 文字，避免公式及自動轉型。詳見[人工決策的 26 欄](v11_schema_and_review.md#人工決策的-26-欄)。
+
+```sh
+H="$RUN/handoff"
+python -m papertrail reconcile validate \
+  --report "$H/integrity-review-snapshot.json" \
+  --manuscript "$EX/manuscript.md" --ledger "$EX/ledger.json" \
+  --binding "$H/integrity-binding-v11.json" \
+  --decisions "$H/integrity-decisions-v11.csv" --out "$RUN/check-01"
+```
+
+每次回匯要指定一個尚未建立的資料夾。上述命令以當次報告副本為準，也可以用 `workflow.json` 的 `integrity_review` 指向的原報告。回匯只比對選定的報告、原稿、證據清冊、綁定及決策表。研究程序、書目卡、期刊或其他材料有變更時，請重新執行完整審查。
+
+| 結束碼 | 如何判讀 |
+|---|---|
+| `0` | 已建表，或既有覆核紀錄的必要欄位齊備。程式無法認證審查人或引文支持程度。 |
+| `4` | 結構與版本相符，仍有人工待查事項。範例表尚未填寫，預期回傳此碼。 |
+| `2` | 版本、問題編號或紀錄條件不符，或命令列參數有誤。 |
+| `3` | 檔案、路徑或內容格式無法處理。 |
+
+### 單獨檢核與示範文件
+
+手上只有稿件與清冊時，可以單獨執行七項檢核。另建人工覆核表時，用 `prepare` 指定該次報告與同一批輸入。
+
+```sh
+DIR=$(python -m papertrail.integrity_review_v11 --manuscript "$EX/manuscript.md" \
+  --ledger "$EX/ledger.json" --out reviews)
+python -m papertrail reconcile prepare --report "$DIR/integrity-review.json" \
+  --manuscript "$EX/manuscript.md" --ledger "$EX/ledger.json" --out "$DIR/handoff"
+```
+
+[示範資料夾](../examples/integrity-v11/demo)內的 Word 和 Excel 對應隨附的模擬報告與綁定檔。文件中提到的驗收紀錄屬於離線工具包。Word 可供列印討論，Excel 可用下列命令重現原有 48 列待查的結果。新跑的審查請使用新表。
+
+```sh
+D="$EX/demo"
+python -m papertrail reconcile validate \
+  --report "$D/integrity-review-snapshot.json" \
+  --manuscript "$EX/manuscript.md" --ledger "$EX/ledger.json" \
+  --binding "$D/integrity-binding-v11.json" \
+  --decisions "$D/稿證_v11_證據與人工覆核清冊.xlsx" --out "$RUN/check-demo"
+```
+
 ## 投稿匿名風險初篩
 
 每次 `review` 會標記可抽取正文中的 email、部分電話格式及明確作者欄位用語。DOCX另檢查作者／最後修改者中繼資料、批註檔存在及常見追蹤修訂XML標記。風險提示不重印匹配的個人資料，只列類別及位置；不會刪除任何資料或產生「匿名版」。
