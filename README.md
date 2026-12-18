@@ -38,6 +38,10 @@ python -m papertrail review examples/integrity-v11/manuscript.md \
 
 在終端機輸入 `python -m papertrail tools` 可列出全部工具及用法，也可在指令後加上 `find`、`read` 或 `write`。這些入口由作者自行開啟，稿件與文獻的傳送、回填均由作者操作。
 
+## 臺灣繁中學術潤飾（選用）
+
+完成證據審查後，如作者明確要求文字潤飾，可說「稿證處理，請潤飾」。先用 Humanizer-zh-TW 的句子編輯規則，再用 Formosa Humanizer 複核臺灣用語與標點；保留事實、引文與證據強度，另存 Word 與證據清冊。單說「稿證處理」仍先審不改；離線 `review` 不執行外部技能。[操作步驟、來源與前後對照](docs/review-first.md#臺灣繁中學術潤飾選用)
+
 ## 指定要投稿的期刊
 
 [24 種期刊投稿規範，按刊名查閱](papertrail/journal-guides.md)
