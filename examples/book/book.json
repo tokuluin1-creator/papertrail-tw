@@ -1,0 +1,11 @@
+{
+  "scope": "book",
+  "printer": "none",
+  "trim_mm": [148, 210],
+  "binding": "膠裝",
+  "ink": "灰階",
+  "paper": "道林紙（示例）",
+  "crop_marks": null,
+  "pdf_x": null,
+  "spine_mm": null
+}

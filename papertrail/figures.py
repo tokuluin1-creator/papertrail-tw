@@ -45,9 +45,9 @@ def multiline(text, columns):
     return "\n".join(wrap(text, width=columns, break_long_words=True, break_on_hyphens=False)) or text
 
 
-def save(fig, directory, stem):
+def save(fig, directory, stem, project):
     fig.savefig(directory / (stem + ".pdf"), bbox_inches="tight", pad_inches=.10)
-    fig.savefig(directory / (stem + ".png"), bbox_inches="tight", pad_inches=.10, dpi=210)
+    fig.savefig(directory / (stem + ".png"), bbox_inches="tight", pad_inches=.10, dpi=600 if getattr(project, "book", None) is not None else 210)
     plt.close(fig)
 
 
@@ -86,7 +86,7 @@ def concept_figure(project, groups, target, stem):
         box(.5, y, label, .23, True)
     box(.12, .5, left, .21)
     box(.88, .5, right, .21)
-    save(fig, target, stem)
+    save(fig, target, stem, project)
     return Figure(stem, "methods", title, src)
 
 
@@ -105,7 +105,7 @@ def value_figure(project, groups, target, stem):
     ax.spines["bottom"].set_color(LIGHT)
     ax.tick_params(axis="both", length=0, pad=5)
     ax.grid(axis="x", color=LIGHT, linewidth=.65, zorder=0)
-    save(fig, target, stem)
+    save(fig, target, stem, project)
     return Figure(stem, "results", f"各組{project.metric}的分布",
                   "measurements.csv。圓點代表單筆紀錄，菱形代表各組平均。")
 

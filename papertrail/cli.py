@@ -12,6 +12,7 @@ from .agents import Ollama, build_draft, inspect_draft, plan_sections, synthesiz
 from .crossref import search
 from .journals import catalogue, lookup
 from .materials import load_project
+from . import book
 from . import reconcile_integrity_v11 as reconciliation
 
 
@@ -33,6 +34,10 @@ def build(input_dir, out, model=None, host="http://127.0.0.1:11434", pdf=False, 
     from .export import export_all
     from .figures import draw_figures
     project = load_project(input_dir, journal)
+    if project.book is not None:
+        if project.journal or template is not None:
+            raise ValueError("專書和期刊或自訂論文版型請分別輸出。")
+        book.resolve(project.book)
     parent = Path(out).resolve()
     if parent.is_relative_to(project.root / "notes"):
         raise ValueError("輸出目錄請設在輸入筆記目錄之外")
@@ -46,7 +51,9 @@ def build(input_dir, out, model=None, host="http://127.0.0.1:11434", pdf=False, 
         review = inspect_draft(project, plan, abstract, sections, client)
         figures = draw_figures(project, staging / "figures")
         export_all(project, plan, abstract, sections, figures, review, model, staging,
-                   Path(template) if template else None, pdf)
+                   Path(template) if template else None, pdf and project.book is None)
+        if project.book is not None:
+            book.process(staging / "draft.docx", staging, project.book)
         stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
         final = parent / (stamp + "-" + uuid.uuid4().hex[:8])
         staging.rename(final)
@@ -68,6 +75,7 @@ def main(argv=None):
     run.add_argument("--pdf", action="store_true", help="以已安裝的 XeLaTeX 編譯 PDF")
     run.add_argument("--template", type=Path, help="自訂 XeLaTeX 檔或含 template.tex 的目錄")
     run.add_argument("--journal", help="投稿刊名或簡稱，可覆寫 project.json 的 journal")
+    book.configure(subs.add_parser("book", help="另排專書 DOCX 校樣或檢查印刷 PDF"))
     guide = subs.add_parser("journal", help="依刊名查投稿規範，省略刊名可列出全部期刊")
     guide.add_argument("name", nargs="?", help="刊名、簡稱，或包含投稿目標的短句")
     resources = subs.add_parser("tools", help="依研究階段選用外部工具，並查看如何將結果帶回稿證")
@@ -93,6 +101,8 @@ def main(argv=None):
                     print(f"{name}  {url}\n{instructions}\n")
         elif args.command == "build":
             print(build(args.input, args.out, args.model, args.ollama_url, args.pdf, args.template, args.allow_remote, args.journal))
+        elif args.command == "book":
+            print(book.standalone(args.source, args.spec, args.out))
         elif args.command == "review":
             from .review import review
             print(review(args.manuscript, args.project, args.out, args.protocol, args.claims,

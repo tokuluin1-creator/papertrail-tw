@@ -42,6 +42,12 @@ python -m papertrail review examples/integrity-v11/manuscript.md \
 
 完成證據審查後，如作者明確要求文字潤飾，可說「稿證處理，請潤飾」。先用 Humanizer-zh-TW 的句子編輯規則，再用 Formosa Humanizer 複核臺灣用語與標點；保留事實、引文與證據強度，另存 Word 與證據清冊。單說「稿證處理」仍先審不改；離線 `review` 不執行外部技能。[操作步驟、來源與前後對照](docs/review-first.md#臺灣繁中學術潤飾選用)
 
+## 撰寫專書與印前檢核
+
+專書從起稿、續章到合稿沿用同一套書籍排版規則。把已確認的出版條件填入 `project.json` 的 `book` 欄位，執行 `build` 時會另排 Word、PDF 校樣並附上檢核表。已有書稿可直接用 `python -m papertrail book 書稿.docx --spec book.json`。既有 PDF 僅供檢查，原檔不動。尚未確認的廠規與需目視核對的項目留在報告中。
+
+[安裝與設定](docs/book.md) · [書籍排版規則](docs/book-layout.md) · [印前驗收清單](docs/preflight.md)
+
 ## 指定要投稿的期刊
 
 [24 種期刊投稿規範，按刊名查閱](papertrail/journal-guides.md)

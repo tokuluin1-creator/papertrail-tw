@@ -79,6 +79,7 @@ class Project:
     measures: list
     hashes: dict
     journal: Journal | None = None
+    book: dict | None = None
 
 
 def number(value):
@@ -238,4 +239,4 @@ def load_project(directory, journal=None):
     if len(bank) == 1:
         raise ValueError("請加入一份研究筆記、已讀書目或數值資料")
     return Project(root, title, question, author.strip(), keywords, demo, metric, group_label, unit,
-                   bank, measures, hashes, target)
+                   bank, measures, hashes, target, meta.get('book'))

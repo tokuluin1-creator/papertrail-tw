@@ -32,7 +32,11 @@ def reftext(source):
     return f"{source.citation.rstrip('。 .')}，{source.location}。"
 
 
-def caption(n, f):
+def caption(n, f, project=None, plan=None, figures=None):
+    if getattr(project, "book", None) is not None:
+        chapter = next(i for i, row in enumerate(plan, 1) if row["id"] == f.section)
+        local = sum(item.section == f.section for item in figures[:n])
+        return f"圖 {chapter}-{local}　{f.title}"
     return f"圖 {n}　{f.title}"
 
 
@@ -87,7 +91,7 @@ def write_tex(project, plan, abstract, sections, figures, refs, dest, template):
             if f.section == key:
                 body.append("\n".join([r"\begin{center}\begin{minipage}{0.94\linewidth}\centering",
                              r"\includegraphics[width=0.86\linewidth]{figures/" + f.stem + ".pdf}",
-                             r"\par\small\bfseries " + tex_escape(caption(i, f)),
+                             r"\par\small\bfseries " + tex_escape(caption(i, f, project, plan, figures)),
                              r"\par\normalfont\footnotesize 資料來源　" + tex_escape(f.source),
                              r"\end{minipage}\end{center}"]))
     bib = [r"\section{參考文獻}", r"\begingroup\small\raggedright", *[tex_escape(s.bibliography) + tex_link(s.url) + r"\par" for s in refs], r"\endgroup"]
@@ -140,8 +144,8 @@ def write_markdown(project, plan, abstract, sections, figures, refs, dest):
             lines.append(MISSING)
         for i, f in enumerate(figures, 1):
             if f.section == key:
-                lines.extend([f"![{md_text(caption(i, f))}](figures/{f.stem}.png)",
-                              md_text(caption(i, f)), "資料來源　" + md_text(f.source)])
+                lines.extend([f"![{md_text(caption(i, f, project, plan, figures))}](figures/{f.stem}.png)",
+                              md_text(caption(i, f, project, plan, figures)), "資料來源　" + md_text(f.source)])
     if refs:
         lines.append("## 參考文獻")
         for s in refs:
@@ -272,7 +276,7 @@ def write_word(project, plan, abstract, sections, figures, refs, dest):
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
                 p.paragraph_format.keep_with_next = True
                 p.add_run().add_picture(str(dest / "figures" / (f.stem + ".png")), width=Cm(13.4))
-                cap = doc.add_paragraph(caption(i, f), "Caption")
+                cap = doc.add_paragraph(caption(i, f, project, plan, figures), "Caption")
                 cap.paragraph_format.keep_with_next = True
                 doc.add_paragraph("資料來源　" + f.source, "Caption")
     if refs:
